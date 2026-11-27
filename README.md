@@ -4,7 +4,7 @@ Kit gratis untuk pemilik usaha kecil yang mau punya website jualan sendiri
 dari HP, tanpa laptop dan tanpa coding. Dibuat untuk menemani tutorial
 YouTube **"Website Jualan dari HP Tanpa Coding"** di channel Bu Ah.
 
-_(tautan YouTube diisi setelah video terbit)_
+https://youtu.be/2Sfg--wTGtg
 
 ## Kenapa website sendiri?
 
